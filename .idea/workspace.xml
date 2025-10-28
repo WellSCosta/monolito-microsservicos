@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="27a5b262-377a-4cd6-a5c1-15e97e516958" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="33O5D8WLtcXH79wrLMuYV71VXOS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="false" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CategoriaMemeApplication.executor": "Run",
+    "Application.ComunidadeMemeApplication.executor": "Run",
+    "Application.MemeMemeApplication.executor": "Run",
+    "Application.MemelandiaApplication.executor": "Run",
+    "Application.UsuarioMemeApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "C:/Users/well/Desktop/Well/Atividade EBAC/tarefas-ebac-main/DS MOD 15 Monolitico para MS/CategoriaMeme/src/main",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "com.intellij.jpb.viewMode"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\well\Desktop\Well\Atividade EBAC\tarefas-ebac-main\DS MOD 15 Monolitico para MS\CategoriaMeme\src\main" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.MemeMemeApplication">
+    <configuration name="CategoriaMemeApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.ebac.andre.CategoriaMeme.CategoriaMemeApplication" />
+      <module name="CategoriaMeme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.ebac.andre.CategoriaMeme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ComunidadeMemeApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.ebac.andre.ComunidadeMeme.ComunidadeMemeApplication" />
+      <module name="ComunidadeMeme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.ebac.andre.ComunidadeMeme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MemeMemeApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.ebac.andre.MemeMeme.MemeMemeApplication" />
+      <module name="MemeMeme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.ebac.andre.MemeMeme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MemelandiaApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.ebac.memelandia.MemelandiaApplication" />
+      <module name="memelandia" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.ebac.memelandia.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UsuarioMemeApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.ebac.andre.UsuarioMeme.UsuarioMemeApplication" />
+      <module name="UsuarioMeme" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.ebac.andre.UsuarioMeme.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.MemeMemeApplication" />
+        <item itemvalue="Application.MemelandiaApplication" />
+        <item itemvalue="Application.ComunidadeMemeApplication" />
+        <item itemvalue="Application.UsuarioMemeApplication" />
+        <item itemvalue="Application.CategoriaMemeApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="27a5b262-377a-4cd6-a5c1-15e97e516958" name="Changes" comment="" />
+      <created>1759175171275</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759175171275</updated>
+    </task>
+    <servers />
+  </component>
+</project>
